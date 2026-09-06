@@ -1,0 +1,13 @@
+h1 {
+  color: tomato;
+}
+ul ol {
+  list-style-type: none;
+}
+button {
+  cursor: pointer;
+}
+a {
+  list-style-type: none;
+  color: inherit;
+}
