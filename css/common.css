@@ -1,0 +1,17 @@
+body {
+  color: #111;
+  font-family: "Monterat" sans-serif;
+}
+ul ol {
+  list-style-type: none;
+}
+button {
+  cursor: pointer;
+}
+a {
+  list-style-type: none;
+  color: inherit;
+}
+button {
+  cursor: pointer;
+}

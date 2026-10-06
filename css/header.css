@@ -1,0 +1,20 @@
+.logo {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 1.11;
+  letter-spacing: -0.03em;
+}
+h1 {
+  color: tomato;
+}
+.nav-menu-links {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1.14;
+  letter-spacing: -0.02em;
+}
+.nav-menu-links:hover,
+.nav-menu-links:focus {
+  color: rgb(253, 146, 34);
+}
