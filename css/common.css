@@ -2,16 +2,44 @@ body {
   color: #111;
   font-family: "Monterat" sans-serif;
 }
-ul ol {
+
+.container {
+  margin: 0 auto;
+  max-width:1168;
+  padding: 0 16px;
+}
+ul {
   list-style-type: none;
+
+  margin-top: 0;
+  margin-bottom: 0;
+  padding-left: 0;
+}
+h1,
+h1,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin: 0;
+
 }
 button {
   cursor: pointer;
 }
 a {
-  list-style-type: none;
+  text-decoration: none;
   color: inherit;
 }
 button {
   cursor: pointer;
 }
+
+img {
+  display: block;
+}
+.accent-color{
+  background-color: #FD9222;
+}
+

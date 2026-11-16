@@ -1,0 +1,25 @@
+.benefits{
+    background-color: rgb(30, 24, 35);
+    margin:72px;
+    color:#fff;
+}
+.title{
+    font-weight: 600;
+font-size: 18px;
+}
+.text{
+   font-weight:400;
+font-size:14px;
+letter-spacing:0.2em;
+color:rba(255,255 255,0.7)
+}
+.scroll-down-liink:hover,
+.scroll-down-link:focus{
+    color:rgb(253, 146, 34);
+}
+.benefits-list-text{
+    font-size:14px;
+    font-weight:400;
+    letter-spacing:-0.2em;
+    line-height:1.3;
+}
