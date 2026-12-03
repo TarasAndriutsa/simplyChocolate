@@ -1,45 +1,51 @@
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
 body {
-  color: #111;
-  font-family: "Monterat" sans-serif;
+  font-size: 14px;
+  font-family: 'Montserat', sans-serif;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: rgb (17 17 17);
+  background: rgb(250 250 250);
 }
 
-.container {
-  margin: 0 auto;
-  max-width:1168;
-  padding: 0 16px;
-}
-ul {
-  list-style-type: none;
-
-  margin-top: 0;
-  margin-bottom: 0;
-  padding-left: 0;
-}
-h1,
-h1,
-h3,
-h4,
-h5,
-h6,
-p {
-  margin: 0;
-
-}
-button {
-  cursor: pointer;
-}
 a {
   text-decoration: none;
   color: inherit;
+  display: inline-block;
+}
+.sr-only {
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  border: 0;
+  padding: 0;
+  clip: rect(0 0 0 0);
+  clip-path: inset(100%);
+  margin: -1px;
+}
+ul,
+ol {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
 }
 button {
+  color: inherit;
   cursor: pointer;
-}
-
-img {
+  font-family: inherit;
   display: block;
 }
-.accent-color{
-  background-color: #FD9222;
+h1,
+h2,
+h3,
+h4,
+p {
+  margin: 0;
 }
-

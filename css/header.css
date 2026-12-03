@@ -1,34 +1,19 @@
-.logo {
-  
-  padding:13px;
-  font-family: "Montserrat", sans-serif;
-  font-weight: 700;
-  font-size: 18px;
-  line-height: 1.11;
-  letter-spacing: -0.03em;
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
-h1 {
-  color: tomato;
+.page-navigation {
+  display: flex;
+  justify-content: space-between;
+}
+.page-menu {
+  display: flex;
+  gap: 24px;
 }
 .nav-menu-links {
-  display: inline-block;
-  padding:30px 0;
   font-weight: 500;
-  font-size: 14px;
+  text-align: center;
   line-height: 1.14;
   letter-spacing: -0.02em;
-}
-.nav-menu-links:hover,
-.nav-menu-links:focus {
-  color: rgb(253, 146, 34);
-}
-.page-navigation{
-  justify-content:space-between;
-  display:flex;
-  align-items:center;
-}
-.page-menu{
-  display:flex;
-  justify-content:space-between;
-  column-gap:24px;
 }
