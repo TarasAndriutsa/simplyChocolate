@@ -1,0 +1,47 @@
+.benefits-section {
+  margin-top: 72px;
+  margin-bottom: 50px;
+  padding: 0;
+  background-color: var(--violet);
+}
+.benefits-list {
+  display: flex;
+  gap: 88px;
+}
+.benefits-list-item {
+  width: 308px;
+  width: calc((100% - 2 * 88px) / 3);
+  letter-spacing: -0.02em;
+  color: var(--white-text);
+}
+.benefits-list-title {
+  text-align: center;
+  margin-bottom: 18px;
+  font-weight: 600;
+  font-size: 18px;
+  color: var(--white-text);
+}
+.benefits-list-description {
+  opacity: 0.7;
+}
+.simply-word {
+  color: var(--accent-color);
+  text-transform: uppercase;
+
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 1.17;
+  letter-spacing: -0.03em;
+}
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  border: 0;
+  padding: 0;
+  white-space: nowrap;
+  clip-path: inset(100%);
+  clip: rect(0 0 0 0);
+  overflow: hidden;
+}

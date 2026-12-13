@@ -1,0 +1,31 @@
+.ingredints-section-title {
+  /* margin: 0 auto; */
+  text-transform: uppercase;
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 117%;
+  letter-spacing: -0.03em;
+  text-align: center;
+  text-transform: uppercase;
+  color: var(--black);
+  width: 411px;
+  margin-bottom: 28px;
+}
+.ingredients-list {
+  display: flex;
+  gap: 24px;
+}
+.ingredients-lisy-item {
+  width: calc((100%-3 * 24px) / 4);
+}
+.ingredients-list-description {
+  width: 486px;
+  margin-bottom: 54px;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.29;
+  letter-spacing: -0.02em;
+  color: var(--black);
+  text-align: center;
+  /* margin: 0 auto; */
+}

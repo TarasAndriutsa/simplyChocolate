@@ -1,0 +1,77 @@
+.hero-section {
+  max-width: 1200px;
+  margin: 0 auto;
+  border-radius: 30px;
+  background-color: var(--violet);
+}
+.how-made-link {
+  min-width: 183px;
+  padding: 14px 40px;
+  font-weight: 600;
+  text-align: center;
+  font-size: 14px;
+  color: var(--white-text);
+  border: 1px solid var(--white-text);
+  border-radius: 100px;
+  /* display: inline-block; */
+}
+/* .scroll-down-link {
+  margin-left: auto;
+  color: var(--white-text);
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1.29;
+  letter-spacing: -0.03em;
+} */
+.hero-wrapper {
+  display: flex;
+  align-items: center;
+  position: relative; /* точка відліку */
+}
+
+.scroll-down-link {
+  position: absolute;
+  right: 0; /* притиснути вправо */
+  top: 50%; /* верх елемента на середину */
+  transform: translateY(-50%); /* підняти на половину своєї висоти */
+}
+.hero-wrapper {
+  display: flex;
+  align-items: center;
+}
+.hero-title {
+  width: 484px;
+  margin-bottom: 32px;
+  font-weight: 500;
+  font-size: 28px;
+  line-height: 1.21;
+  letter-spacing: -0.03em;
+  color: var(--white-text);
+}
+.hero-btn {
+  margin-right: 16px;
+  min-width: 144px;
+  /* min-height: 45px; */
+  background-color: var(--accent-color);
+  border: none;
+  font-weight: 600px;
+  padding: 14px 40px;
+  border-radius: 100px;
+  background-color: rgb(253 146 34);
+  padding: 14px 40px;
+  border-radius: 100px;
+  color: var(--white-text);
+}
+.hero-btn:hover,
+.hero-btn:focus {
+  background-color: var(--accent-color);
+}
+
+.how-made-link:hover,
+.how-made-link:focus {
+  color: rgb(253 146 34);
+}
+.scroll-down-link :focus,
+.scroll-down-link:hover {
+  color: rgb(253 146 34);
+}

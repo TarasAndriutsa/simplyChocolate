@@ -3,3 +3,21 @@
   padding: 0 16px;
   margin: 0 auto;
 }
+.hero-section-container {
+  /* max-width: 1200px; */
+  padding: 381px 56px 40px;
+  margin-left: auto;
+  margin-right: auto;
+  background-color: var(--violet);
+  border-radius: 30px;
+}
+.benefits-section-container {
+  margin: 0 auto;
+  padding: 50px 34px;
+  align-items: center;
+  /* background-color: var(--violet); */
+}
+.section-padding {
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
