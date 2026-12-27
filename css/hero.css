@@ -1,9 +1,10 @@
 .hero-section {
-  max-width: 1200px;
+  max-width: 1168px;
   margin: 0 auto;
+  padding: 0 16px;
   border-radius: 30px;
-  background-color: var(--violet);
 }
+
 .how-made-link {
   min-width: 183px;
   padding: 14px 40px;
@@ -15,26 +16,19 @@
   border-radius: 100px;
   /* display: inline-block; */
 }
-/* .scroll-down-link {
+.scroll-down-link {
   margin-left: auto;
   color: var(--white-text);
   font-weight: 500;
   font-size: 14px;
   line-height: 1.29;
   letter-spacing: -0.03em;
-} */
+}
 .hero-wrapper {
   display: flex;
   align-items: center;
-  position: relative; /* точка відліку */
 }
 
-.scroll-down-link {
-  position: absolute;
-  right: 0; /* притиснути вправо */
-  top: 50%; /* верх елемента на середину */
-  transform: translateY(-50%); /* підняти на половину своєї висоти */
-}
 .hero-wrapper {
   display: flex;
   align-items: center;
@@ -55,7 +49,6 @@
   background-color: var(--accent-color);
   border: none;
   font-weight: 600px;
-  padding: 14px 40px;
   border-radius: 100px;
   background-color: rgb(253 146 34);
   padding: 14px 40px;
@@ -75,3 +68,14 @@
 .scroll-down-link:hover {
   color: rgb(253 146 34);
 }
+/* .scroll-down-link {
+  position: absolute; 
+   right: 0;  притиснути вправо
+  top: 50%; верх елемента на середину
+  transform: translateY(-50%); підняти на половину своєї висоти
+}
+  position: relative; точка відліку for hero wrapper
+.hero-section-inner-wrapper {
+  display: flex;
+  justify-content: space-between;
+}  */

@@ -1,8 +1,12 @@
 .benefits-section {
   margin-top: 72px;
   margin-bottom: 50px;
-  padding: 0;
   background-color: var(--violet);
+  padding-top: 50px;
+  padding-bottom: 50px;
+  padding-left: 34px;
+  padding-right: 34px;
+  /* text-align: left; */
 }
 .benefits-list {
   display: flex;
@@ -15,14 +19,15 @@
   color: var(--white-text);
 }
 .benefits-list-title {
-  text-align: center;
+  text-align: left;
   margin-bottom: 18px;
   font-weight: 600;
   font-size: 18px;
   color: var(--white-text);
 }
+
 .benefits-list-description {
-  opacity: 0.7;
+  color: rgba(255, 255, 255, 0.7);
 }
 .simply-word {
   color: var(--accent-color);

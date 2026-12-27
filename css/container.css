@@ -4,20 +4,22 @@
   margin: 0 auto;
 }
 .hero-section-container {
-  /* max-width: 1200px; */
-  padding: 381px 56px 40px;
-  margin-left: auto;
-  margin-right: auto;
-  background-color: var(--violet);
+  margin: 0 auto;
+  padding-left: 56px;
+  padding-right: 56px;
+  padding-top: 381px;
+  padding-bottom: 40px;
+  max-width: 1168px;
   border-radius: 30px;
+  background-color: var(--violet);
+  /*! ПАДІНГИ НА СЕКЦІЇ ДОДАЮТЬСЯ АЛЕ ПРОСТІШЕ 72ПХ НА ДОДАТКОВИЙ КЛАС У ФАЙЛІ  ХІРО СЕКЦІЇ =72ПХ ЩОБ ЯК ПО МАКТУ(<SECTION CLASS="HERO-SECTION"> І <DIV CLASS="CONTAINER">) 
+  
+   
+  margin-left: auto;
+  margin-right: auto; */
 }
 .benefits-section-container {
-  margin: 0 auto;
-  padding: 50px 34px;
-  align-items: center;
+  /* padding: 0 34px; */
+  width: calc((100% - 2 * 88) / 3);
   /* background-color: var(--violet); */
-}
-.section-padding {
-  padding-top: 50px;
-  padding-bottom: 50px;
 }

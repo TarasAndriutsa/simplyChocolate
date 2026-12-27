@@ -1,12 +1,12 @@
-.ingredints-section-title {
-  /* margin: 0 auto; */
+.ingredients .section-title {
+  margin: 0 auto;
   text-transform: uppercase;
   font-weight: 600;
   font-size: 24px;
-  line-height: 117%;
+  margin-bottom: 28px;
+  line-height: 1.17;
   letter-spacing: -0.03em;
   text-align: center;
-  text-transform: uppercase;
   color: var(--black);
   width: 411px;
   margin-bottom: 28px;
@@ -14,18 +14,47 @@
 .ingredients-list {
   display: flex;
   gap: 24px;
+  width: calc((100% - 3 * 24px) / 4);
 }
-.ingredients-lisy-item {
-  width: calc((100%-3 * 24px) / 4);
+.ingredients-list-item {
+  padding: 28px 32px;
+  border-radius: 15px;
+  border: 1px solid var(--accent-color);
+  min-width: 266px;
+  min-height: 266px;
+}
+.ingredients-list-item:nth-child(3) {
+  background-color: var(--violet);
+}
+.ingredients-list-item:nth-child(even) {
+  background-color: transparent;
+}
+.ingredients-list-item:nth-child(odd) {
+  color: var(--white-text);
+  border: transparent;
+}
+.ingredients-list-item:first-child {
+  background-color: var(--accent-color);
+  border-color: var(--accent-color);
+}
+.ingredients-list-title {
+  line-height: 1.18;
+  text-transform: uppercase;
+  font-weight: 600;
+  font-size: 14px;
 }
 .ingredients-list-description {
   width: 486px;
-  margin-bottom: 54px;
   font-weight: 400;
   font-size: 14px;
-  line-height: 1.29;
   letter-spacing: -0.02em;
   color: var(--black);
   text-align: center;
-  /* margin: 0 auto; */
+  margin: 0 auto;
+  margin-bottom: 54px;
+}
+.ingredients-list-img {
+  min-width: 202px;
+  min-height: 156px;
+  margin-bottom: 36px;
 }
